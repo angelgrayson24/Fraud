@@ -1,0 +1,7 @@
+fraudTrain.csv
+fraudTest.csv
+tableau_scored_test.csv
+*.hyper
+.env
+.DS_Store
+.ipynb_checkpoints/

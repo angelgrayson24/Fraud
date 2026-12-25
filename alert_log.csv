@@ -1,0 +1,47 @@
+txn_ts,merchant,amt,tier,score,action,was_fraud
+2020-10-04 00:16:22,"Streich, Dietrich and Barton",1115.75,CALL,0.989,text (dry run) + call (dry run),1
+2020-10-04 00:52:01,Kris-Weimann,776.66,CALL,0.985,text (dry run) + call (dry run),1
+2020-10-04 00:57:53,DuBuque LLC,346.71,CALL,0.999,text (dry run) + call skipped (card already called today),1
+2020-10-04 00:58:45,Wolf Inc,357.63,CALL,1.0,text (dry run) + call skipped (card already called today),1
+2020-10-04 01:20:17,Maggio-Fahey,11.98,TEXT,0.709,text (dry run),0
+2020-10-04 01:54:21,"Casper, Hand and Zulauf",309.78,CALL,0.998,text (dry run) + call (dry run),1
+2020-10-04 02:30:24,"Christiansen, Goyette and Schamberger",22.11,CALL,0.995,text (dry run) + call (dry run),1
+2020-10-04 03:22:41,Auer-Mosciski,336.15,CALL,0.983,text (dry run) + call (dry run),1
+2020-10-04 03:31:40,Dach-Borer,14.53,CALL,0.992,text (dry run) + call skipped (card already called today),1
+2020-10-04 03:54:06,Price Inc,1050.15,CALL,0.994,text (dry run) + call skipped (card already called today),1
+2020-10-04 05:16:40,Stracke-Lemke,313.57,CALL,0.997,text (dry run) + call skipped (card already called today),1
+2020-10-04 06:13:35,"Stehr, Jewess and Schimmel",1222.65,TEXT,0.804,text (dry run),0
+2020-10-04 14:02:57,Dickinson Ltd,19.56,TEXT,0.746,text (dry run),0
+2020-10-04 18:49:00,"Kihn, Abernathy and Douglas",991.94,CALL,0.999,text (dry run) + call skipped (card already called today),1
+2020-10-04 19:26:08,Nienow PLC,522.89,TEXT,0.905,text (dry run),0
+2020-10-04 20:18:51,Corwin-Gorczany,902.67,CALL,0.997,text (dry run) + call (dry run),1
+2020-10-04 22:00:18,Murray-Smitham,318.43,CALL,1.0,text (dry run) + call skipped (card already called today),1
+2020-10-04 22:06:26,Langworth LLC,18.57,TEXT,0.606,text (dry run),0
+2020-10-04 22:08:57,Kozey-Boehm,1198.12,CALL,0.996,text (dry run) + call skipped (card already called today),1
+2020-10-04 22:17:25,Boyer-Reichert,1180.19,CALL,0.998,text (dry run) + call skipped (card already called today),1
+2020-10-04 22:17:52,"Terry, Johns and Bins",50.31,CALL,0.992,text (dry run) + call skipped (card already called today),1
+2020-10-04 22:19:08,Waelchi Inc,16.73,TEXT,0.619,text (dry run),0
+2020-10-04 22:23:54,Homenick LLC,17.05,CALL,0.98,text (dry run) + call skipped (card already called today),1
+2020-10-04 22:25:37,Padberg-Welch,360.25,CALL,1.0,text (dry run) + call skipped (card already called today),1
+2020-10-04 22:28:19,Shanahan-Lehner,20.21,TEXT,0.905,text (dry run),1
+2020-10-04 22:35:03,O'Keefe-Wisoky,132.25,TEXT,0.949,suppressed (daily text cap),1
+2020-10-04 22:36:23,Terry-Huel,941.23,CALL,0.998,suppressed (daily text cap),1
+2020-10-04 22:36:47,Kerluke-Abshire,1098.48,CALL,0.999,suppressed (daily text cap),1
+2020-10-04 22:42:31,"Ruecker, Beer and Collier",899.79,CALL,0.999,suppressed (daily text cap),1
+2020-10-04 22:45:15,"Parisian, Schiller and Altenwerth",790.28,CALL,1.0,suppressed (daily text cap),1
+2020-10-04 22:54:31,Cartwright PLC,6.81,TEXT,0.678,suppressed (daily text cap),0
+2020-10-04 22:57:03,Reynolds-Schinner,49.66,CALL,0.987,suppressed (daily text cap),1
+2020-10-04 22:58:05,"Nienow, Ankunding and Collier",8.29,CALL,0.997,suppressed (daily text cap),1
+2020-10-04 22:58:19,Koelpin and Sons,832.54,CALL,0.999,suppressed (daily text cap),1
+2020-10-04 22:59:20,Bechtelar-Rippin,118.24,CALL,0.999,suppressed (daily text cap),1
+2020-10-04 23:01:29,Volkman-Predovic,914.64,CALL,1.0,suppressed (daily text cap),1
+2020-10-04 23:03:28,Pacocha-Bauch,1183.63,TEXT,0.881,suppressed (daily text cap),0
+2020-10-04 23:12:06,Fahey Inc,21.22,TEXT,0.957,suppressed (daily text cap),1
+2020-10-04 23:14:37,Kris-Padberg,893.45,CALL,1.0,suppressed (daily text cap),1
+2020-10-04 23:25:32,Kautzer and Sons,17.37,TEXT,0.825,suppressed (daily text cap),0
+2020-10-04 23:26:26,"Heathcote, Yost and Kertzmann",1024.42,CALL,1.0,suppressed (daily text cap),1
+2020-10-04 23:29:53,"Little, Gutmann and Lynch",1118.62,CALL,0.999,suppressed (daily text cap),1
+2020-10-04 23:36:28,Kirlin and Sons,20.5,TEXT,0.927,suppressed (daily text cap),1
+2020-10-04 23:47:58,"Kuhic, Bins and Pfeffer",991.2,CALL,0.999,suppressed (daily text cap),1
+2020-10-04 23:51:24,Powlowski-Weimann,135.24,TEXT,0.903,suppressed (daily text cap),0
+2020-10-04 23:52:06,"Mosciski, Ziemann and Farrell",977.08,CALL,0.999,suppressed (daily text cap),1

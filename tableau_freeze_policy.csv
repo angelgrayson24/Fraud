@@ -1,0 +1,4 @@
+policy,fraud_dollars_stopped_pct,stopped_low_95,stopped_high_95,customers_frozen_by_mistake_per_day,legit_purchases_blocked_per_day
+A. Alert only (no freeze),0.0,0.0,0.0,0.0,0.0
+B. Freeze only if customer says not me,63.7717677250265,59.80763561947666,68.00418069515612,0.0,0.0
+C. B + auto-freeze if no reply,84.93144848835374,84.45020766246789,85.33468136421416,0.6078865979381444,0.23958762886597937

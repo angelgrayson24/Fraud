@@ -1,9 +1,16 @@
+<<<<<<< HEAD
+=======
 # Fraud
 Credit card fraud
+>>>>>>> 160ca501a1ae99f9d484b132281a48f5bc72c4c6
 # Credit Card Fraud: Who Falls Victim, and How to Stop It
 
 An end-to-end fraud analytics project: **SQL (PostgreSQL)** to find the patterns, **Python machine learning** to rank suspicious transactions, an **alerting and card-freeze workflow**, and a **Tableau dashboard** that tells the story.
 
+<<<<<<< HEAD
+![Dashboard](images/fraud_story_dashboard.png)
+=======
+>>>>>>> 160ca501a1ae99f9d484b132281a48f5bc72c4c6
 
 **Live dashboard:** [Tableau Public](https://public.tableau.com/app/profile/angelneke.grayson/viz/DebitCardFraud/Dashboard1) &nbsp;|&nbsp; 
 
@@ -178,3 +185,9 @@ pip install pandas numpy sqlalchemy psycopg2-binary scikit-learn matplotlib seab
 ## Author
 
 **Angelneke Grayson**
+<<<<<<< HEAD
+
+
+
+=======
+>>>>>>> 160ca501a1ae99f9d484b132281a48f5bc72c4c6
