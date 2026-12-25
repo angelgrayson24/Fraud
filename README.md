@@ -1,5 +1,5 @@
 # Fraud
-Debit card fraud
+Credit card fraud
 # Credit Card Fraud: Who Falls Victim, and How to Stop It
 
 An end-to-end fraud analytics project: **SQL (PostgreSQL)** to find the patterns, **Python machine learning** to rank suspicious transactions, an **alerting and card-freeze workflow**, and a **Tableau dashboard** that tells the story.
