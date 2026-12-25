@@ -180,9 +180,3 @@ pip install pandas numpy sqlalchemy psycopg2-binary scikit-learn matplotlib seab
 ## Author
 
 **Angelneke Grayson**
-<<<<<<< HEAD
-
-
-
-=======
->>>>>>> 160ca501a1ae99f9d484b132281a48f5bc72c4c6
